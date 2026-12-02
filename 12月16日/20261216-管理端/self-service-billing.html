@@ -1005,7 +1005,7 @@ body.protoWeb-review-mode .protoWeb-docs-backdrop { display: none !important; }
     </div>
     <div class="fn-bar"><button class="btn primary" id="addFnBtn">＋ 新增功能</button></div>
     <div class="panel" id="panel"></div>
-    <div class="panel" id="itemsPanel" data-proto-scope="view:fn-items" style="display:none"></div>
+    <div class="panel" id="itemsPanel" data-proto-scope="layer:fn-items" style="display:none"></div>
     <div class="pager" id="pager"></div>
   </section>
 </section>
@@ -1208,7 +1208,7 @@ body.protoWeb-review-mode .protoWeb-docs-backdrop { display: none !important; }
 
   function openDialog(title, body, footer){
     dialog.className = "dialog";
-    dialog.setAttribute("data-proto-scope", "view:fn-add");
+    dialog.setAttribute("data-proto-scope", "layer:fn-add");
     dialog.innerHTML = '<h3>' + esc(title) + '<span class="dlg-close" data-act="close">×</span></h3><div class="body">' + body + '</div><div class="foot">' + footer + '</div>';
     mask.classList.add("show");
   }
@@ -1266,7 +1266,7 @@ body.protoWeb-review-mode .protoWeb-docs-backdrop { display: none !important; }
   function openConfigDialog(func, group){
     var list = ITEMS[func.id] || [];
     dialog.className = "dialog cfg";
-    dialog.setAttribute("data-proto-scope", "view:fn-cfg");
+    dialog.setAttribute("data-proto-scope", "layer:fn-cfg");
     dialog.innerHTML =
       '<h3>自助开单配置-' + esc(func.category) + '<span class="dlg-close" data-act="close">×</span></h3>' +
       '<div class="cfg-body">' +
@@ -1756,7 +1756,7 @@ body.protoWeb-review-mode .protoWeb-docs-backdrop { display: none !important; }
     },
     {
       "id": "note-mx2ms8p5-2-0fe72df3b0",
-      "scope": "view:fn-items",
+      "scope": "layer:fn-items",
       "target": "#itemsPanel",
       "x": 0.9426333996478364,
       "y": 0.14278378583929333,
@@ -1766,8 +1766,8 @@ body.protoWeb-review-mode .protoWeb-docs-backdrop { display: none !important; }
     },
     {
       "id": "note-mx2mxxuq-1-7cb61c2dad",
-      "scope": "view:fn-cfg",
-      "target": "#app div.cfg-sec:nth-of-type(1) > h4",
+      "scope": "layer:fn-cfg",
+      "target": "#dialog .cfg-sec h4",
       "x": 0.13729852657675318,
       "y": 0.11598510178226121,
       "title": "基础配置优化",
@@ -1777,7 +1777,7 @@ body.protoWeb-review-mode .protoWeb-docs-backdrop { display: none !important; }
   ],
   "reviewRevision": "20261130024500-scope01"
 }
-  </script>
+</script>
 <!-- PROTO_WEB_WEB_ANNOTATION_RUNTIME_START -->
 <!-- PROTOTYPE_ANNOTATION_THIRD_PARTY_LICENSE: Marked
 # License information
